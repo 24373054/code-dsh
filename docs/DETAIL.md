@@ -46,9 +46,18 @@ risk, decision and signed record. Click any stage to see the exact fields the en
 
 ![Scenario detail · seven stages and the final decision](console-scenario-detail.png)
 
-Switch the condition to "over limit" and the same request is stopped before submission: the comparison table
-shows request vs allowed range for amount, payee, frequency and time window, with the risk score and each
-factor's contribution. You can see how an allow or a block happens without reading any documentation.
+Under each stage sits the comparison table: amount, action, payee, frequency and time window are checked one by
+one against the delegated range, with the delegation chain beside it — limits can only narrow down the chain.
+
+![Authorization boundaries and delegation chain](console-scenario-boundaries.png)
+
+The risk score breaks down into amount, payee, frequency and history. The band it lands in decides whether the
+request is allowed, throttled, escalated or blocked — switch the condition to "over limit" and the same request
+is stopped before submission.
+
+![Risk score and factors](console-scenario-risk.png)
+
+You can see how an allow or a block happens without reading any documentation.
 
 ## A typical day
 
