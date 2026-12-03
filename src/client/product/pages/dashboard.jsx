@@ -101,6 +101,26 @@ export function DashboardPage() {
           </div>
         </section>
       ) : null}
+
+      <section className="tp-scn-teaser" aria-label="场景演示">
+        <div className="tp-scn-teaser-main">
+          <span className="tp-scn-teaser-icon"><Icon name="layers" size={16} /></span>
+          <div>
+            <div className="tp-scn-teaser-title">想先看看一笔付款是怎么被核验的？</div>
+            <div className="tp-scn-teaser-sub">四个真实场景，逐步演示身份、授权边界、风险评分与签名留痕如何共同决定一次放行。</div>
+          </div>
+        </div>
+        <div className="tp-scn-teaser-side">
+          <div className="tp-scn-teaser-chips">
+            <span>个人汇款</span>
+            <span>订阅购买</span>
+            <span>日常消费</span>
+            <span>企业采购</span>
+          </div>
+          <Button variant="primary" icon="play" onClick={() => go('scenarios')}>场景演示</Button>
+        </div>
+      </section>
+
       <div className="tp-stat-grid">
         <StatCard label="待我审批" value={pending.length} unit="项" icon="shield" iconTone="var(--tp-warn)"
           foot={stats.overdueApprovals ? `${stats.overdueApprovals} 项已超时` : '全部按时'} />

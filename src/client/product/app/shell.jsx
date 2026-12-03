@@ -21,6 +21,7 @@ import { DelegationsPage } from '../pages/delegations.jsx'
 import { GovernancePage } from '../pages/governance.jsx'
 import { AuditPage, CaseDetailPage } from '../pages/audit.jsx'
 import { ProductSettingsPage } from '../pages/settings.jsx'
+import { ScenariosPage, ScenarioDetailPage } from '../pages/scenarios.jsx'
 
 /** Top-level tabs, in product order. */
 const TABS = [
@@ -29,13 +30,14 @@ const TABS = [
   { id: 'tasks', label: '付款任务', icon: 'package' },
   { id: 'agents', label: '代理', icon: 'users' },
   { id: 'delegations', label: '委托授权', icon: 'branch' },
+  { id: 'scenarios', label: '场景', icon: 'layers' },
   { id: 'governance', label: '治理策略', icon: 'sliders' },
   { id: 'audit', label: '审计', icon: 'fileText' },
   { id: 'settings', label: '设置', icon: 'settings' }
 ]
 
 /** Detail pages and the tab they belong to. */
-const DETAIL_PARENT = { task: 'tasks', agent: 'agents', case: 'audit' }
+const DETAIL_PARENT = { task: 'tasks', agent: 'agents', case: 'audit', scenario: 'scenarios' }
 
 /** Console shell. */
 export function Shell() {
@@ -225,7 +227,7 @@ export function Shell() {
       </nav>
 
       <main className="tp-main">
-        {route.page !== 'dashboard' && route.page !== 'approvals' && route.page !== 'tasks' && route.page !== 'agents' && route.page !== 'delegations' && route.page !== 'governance' && route.page !== 'audit' && route.page !== 'settings' ? (
+        {route.page !== 'dashboard' && route.page !== 'approvals' && route.page !== 'tasks' && route.page !== 'agents' && route.page !== 'delegations' && route.page !== 'scenarios' && route.page !== 'governance' && route.page !== 'audit' && route.page !== 'settings' ? (
           <div className="tp-breadcrumb">
             <button type="button" className="tp-back" onClick={back}>
               <Icon name="arrowLeft" size={14} />
@@ -253,6 +255,8 @@ function renderPage(route) {
     case 'agents': return <AgentsPage />
     case 'agent': return <AgentDetailPage agentId={route.params?.agentId} />
     case 'delegations': return <DelegationsPage />
+    case 'scenarios': return <ScenariosPage />
+    case 'scenario': return <ScenarioDetailPage scenarioId={route.params?.scenarioId} />
     case 'governance': return <GovernancePage />
     case 'audit': return <AuditPage />
     case 'case': return <CaseDetailPage caseId={route.params?.caseId} />

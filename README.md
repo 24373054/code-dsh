@@ -128,7 +128,11 @@ rendered by the plugin — no separate web app, no extra port.
 
 ![审批工作台](docs/console-approvals.png)
 
-The workspace ships eight tabs, in the order an operator actually works:
+![场景演示 · 四个真实场景与七阶段核验](docs/console-scenarios.png)
+
+![场景详情 · 委托边界与最终决策](docs/console-scenario-detail.png)
+
+The workspace ships nine tabs, in the order an operator actually works:
 
 | Tab | What it answers |
 | --- | --- |
@@ -138,6 +142,7 @@ The workspace ships eight tabs, in the order an operator actually works:
 | 代理 / Agents | The agent roster as a workforce: trust score, monthly volume, success rate, declared capabilities and credentials, plus per-agent detail pages. |
 | 委托授权 / Delegations | The delegated authority chain: per-link and chain-wide limits, used-today totals, validity windows, remaining validity and revocation. |
 | 治理策略 / Governance | Risk policy versions, thresholds (block / step-up / throttle), model revisions, drafts and the publish action with version history. |
+| 场景 / Scenarios | Four real cases (family transfer, API subscription, daily coffee, vendor settlement) walked through the seven-stage verification pipeline with boundary, delegation, risk and evidence detail — allow, throttle, escalate and block are all covered. |
 | 审计与案件 / Audit & cases | Cases under investigation, planned evidence coverage and reports, with per-case detail and investigation records. |
 | 设置 / Settings | Organization profile, workspace preferences, demo-data export and a typed-`RESET` restore. |
 
@@ -183,6 +188,18 @@ export of the external-service adapter has been removed.
   and unknown or unreadable data never yields `ALLOW`.
 
 ## Release notes
+
+### 0.10.0 · Scenario walkthroughs
+
+- New **Scenarios** tab: 个人汇款 / 订阅购买 / 日常消费 / 企业采购, four demo cases that cover all
+  four outcomes (放行 / 限流 / 转人工 / 拦截).
+- Each case visualises the seven verification stages — identity, credential, delegation boundary,
+  policy, risk, decision, signed record — and replays the pipeline when a demo condition changes.
+- The detail page unfolds the boundary comparison table, the multi-level delegation chain, the risk
+  score with per-factor contribution and the signed evidence trail, so an allow or a block can be
+  understood without reading the tool documentation.
+- The overview page links to the walkthrough, and the plugin detail docs (zh/en) document it with
+  screenshots.
 
 ### 0.9.2 · Brand and finishing touches
 

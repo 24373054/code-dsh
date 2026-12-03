@@ -29,9 +29,26 @@ the chat, so you can keep talking to your agent while clearing approvals.
 | Payment tasks | Follow each payment's progress, risk decision, executing agent and audit trail |
 | Agents | Meet your agent team: duties, trust score, limits, success rate and recent activity |
 | Delegations | Set each agent's single-payment cap, daily cap, validity window and allowed actions |
+| Scenarios | Watch four real cases (family transfer, API subscription, daily coffee, vendor settlement) step through verification |
 | Governance | Tune the block / escalate / throttle risk thresholds and publish new policy versions |
 | Audit | Review escalated cases, evidence coverage and generate reports for finance and compliance |
 | Settings | Workspace info, notification preferences, data export and reset |
+
+## See a full verification first
+
+Not sure what "verification" actually checks? Open **Scenarios**, pick the case closest to your business, and
+switch the demo condition:
+
+![Scenarios · four real cases](console-scenarios.png)
+
+A USD 800 family transfer walks through seven stages — identity, credential, delegation boundary, policy,
+risk, decision and signed record. Click any stage to see the exact fields the engine checked.
+
+![Scenario detail · seven stages and the final decision](console-scenario-detail.png)
+
+Switch the condition to "over limit" and the same request is stopped before submission: the comparison table
+shows request vs allowed range for amount, payee, frequency and time window, with the risk score and each
+factor's contribution. You can see how an allow or a block happens without reading any documentation.
 
 ## A typical day
 
@@ -61,6 +78,13 @@ the chat, so you can keep talking to your agent while clearing approvals.
 - **Recoverable** — restore the sample workspace with one click; records created while experimenting are cleared.
 
 ## Release notes
+
+### 0.10.0 · Scenario walkthroughs
+
+- New **Scenarios** page: four real cases (family transfer, API subscription, daily coffee, vendor settlement) covering allow, throttle, escalate and block.
+- Each case visualises the seven stages — identity, credential, delegation boundary, policy, risk, decision, signed record — and can replay verification for another condition.
+- Boundary comparison, multi-level delegation chain, risk factors and evidence trail unfold in place, so "why allowed / why blocked" is visible at a glance.
+- The overview links to the walkthrough, so a first-time user can watch a demo before running their own workspace.
 
 ### 0.9.2 · Brand and details
 

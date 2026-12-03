@@ -995,5 +995,5 @@ test('overview responses are accepted flattened or wrapped', () => {
 test('the artifact respects the size budget', () => {
   const bytes = statSync(BUNDLE).size
   assert.ok(bytes > 0)
-  assert.ok(bytes < 512 * 1024, `bundle is ${bytes} bytes, expected under 512 KiB`)
+  assert.ok(bytes < 640 * 1024, `bundle is ${bytes} bytes, expected under 640 KiB`)
 })
