@@ -1125,26 +1125,26 @@ body[data-ds-dark-theme] .tp-root {
 .tp-bounds-limit { color: var(--tp-text-2); font-variant-numeric: tabular-nums; }
 .tp-bounds-verdict { display: flex; justify-content: flex-end; }
 
-.tp-chain { display: flex; flex-direction: column; }
-.tp-chain-step { display: flex; gap: 11px; }
-.tp-chain-rail { flex: none; display: flex; flex-direction: column; align-items: center; width: 22px; }
-.tp-chain-node {
+.tp-vchain { display: flex; flex-direction: column; }
+.tp-vchain-step { display: flex; gap: 11px; }
+.tp-vchain-rail { flex: none; display: flex; flex-direction: column; align-items: center; width: 22px; }
+.tp-vchain-node {
   display: inline-flex; align-items: center; justify-content: center;
   width: 22px; height: 22px; border-radius: 50%;
   border: 1px solid var(--tp-border); background: var(--tp-surface-2);
   font-size: 10.5px; font-weight: 700; color: var(--tp-text-2);
 }
-.tp-chain-line { flex: 1; width: 1px; min-height: 16px; margin: 3px 0; background: var(--tp-border); }
-.tp-chain-body { flex: 1; min-width: 0; padding-bottom: 14px; }
-.tp-chain-step:last-child .tp-chain-body { padding-bottom: 0; }
-.tp-chain-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-.tp-chain-name { font-size: 12.5px; font-weight: 600; }
-.tp-chain-meta { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 3px; font-size: 11px; color: var(--tp-text-2); }
-.tp-chain-did {
+.tp-vchain-line { flex: 1; width: 1px; min-height: 16px; margin: 3px 0; background: var(--tp-border); }
+.tp-vchain-body { flex: 1; min-width: 0; padding-bottom: 14px; }
+.tp-vchain-step:last-child .tp-vchain-body { padding-bottom: 0; }
+.tp-vchain-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.tp-vchain-name { font-size: 12.5px; font-weight: 600; }
+.tp-vchain-meta { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 3px; font-size: 11px; color: var(--tp-text-2); }
+.tp-vchain-did {
   margin-top: 2px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 10px; color: var(--tp-text-3); word-break: break-all;
 }
-.tp-chain-narrow {
+.tp-vchain-narrow {
   display: inline-flex; align-items: center; gap: 4px; margin-top: 5px;
   padding: 2px 7px; border-radius: 999px;
   background: var(--tp-accent-soft); color: var(--tp-accent); font-size: 10px; font-weight: 600;

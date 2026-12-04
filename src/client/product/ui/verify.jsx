@@ -117,25 +117,25 @@ export function BoundaryCheck({ rows }) {
  */
 export function DelegationChain({ nodes }) {
   return (
-    <div className="tp-chain">
+    <div className="tp-vchain">
       {nodes.map((node, index) => (
-        <div className="tp-chain-step" key={node.did}>
-          <div className="tp-chain-rail">
-            <span className="tp-chain-node">{index + 1}</span>
-            {index < nodes.length - 1 ? <span className="tp-chain-line" /> : null}
+        <div className="tp-vchain-step" key={node.did}>
+          <div className="tp-vchain-rail">
+            <span className="tp-vchain-node">{index + 1}</span>
+            {index < nodes.length - 1 ? <span className="tp-vchain-line" /> : null}
           </div>
-          <div className="tp-chain-body">
-            <div className="tp-chain-row">
-              <span className="tp-chain-name">{node.name}</span>
+          <div className="tp-vchain-body">
+            <div className="tp-vchain-row">
+              <span className="tp-vchain-name">{node.name}</span>
               <Tag tone={index === 0 ? 'neutral' : 'info'}>{node.role}</Tag>
             </div>
-            <div className="tp-chain-meta">
+            <div className="tp-vchain-meta">
               <span>单笔额度 {node.limit}</span>
               {node.limitNote ? <span className="tp-faint">· {node.limitNote}</span> : null}
             </div>
-            <div className="tp-chain-did">{node.did}</div>
+            <div className="tp-vchain-did">{node.did}</div>
             {node.narrowed ? (
-              <div className="tp-chain-narrow">
+              <div className="tp-vchain-narrow">
                 <Icon name="arrowRight" size={11} />
                 委托给下一级：额度不放大
               </div>
